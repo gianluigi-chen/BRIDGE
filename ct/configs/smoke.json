@@ -1,0 +1,30 @@
+{
+  "study_id": "synthetic-smoke-test",
+  "outcome_id": "positive = original pair, negative = within-site and within-split report rotation",
+  "feature_set_id": "synthetic-image12-text10",
+  "methods": [
+    "fedprox",
+    "fedavg",
+    "bridge_size",
+    "bridge_abs",
+    "bridge"
+  ],
+  "rounds": 5,
+  "warmup_rounds": 1,
+  "hidden_dim": 12,
+  "adapter_dim": 4,
+  "batch_size": 16,
+  "learning_rate": 0.005,
+  "patience": 5,
+  "bootstrap_samples": 20,
+  "test_bootstrap": 60,
+  "noninferiority_margin": 0.01,
+  "sites": [
+    "site_a",
+    "site_b",
+    "site_c",
+    "site_d",
+    "site_e"
+  ],
+  "fusion": "concat_product"
+}
