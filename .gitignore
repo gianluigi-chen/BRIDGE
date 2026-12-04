@@ -1,0 +1,21 @@
+# Only source and documentation are intended for version control.
+*
+!*/
+!*.py
+!*.md
+!requirements.txt
+!LICENSE
+!.gitignore
+!/ct/configs/smoke.json
+!/ct/configs/matching.json
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+data/
+private/
+runs/
+output/
+outputs/
+checkpoints/
+results/
