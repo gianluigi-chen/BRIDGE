@@ -1,0 +1,38 @@
+{
+  "study_id": "five-hospital-chest-ct-report-matching-v1-product",
+  "outcome_id": "positive = original pair, negative = within-site and within-split report rotation",
+  "feature_set_id": "frozen-image-and-report-vectors",
+  "sites": [
+    "site_a",
+    "site_b",
+    "site_c",
+    "site_d",
+    "site_e"
+  ],
+  "methods": [
+    "fedprox",
+    "fedavg",
+    "bridge_size",
+    "bridge_abs",
+    "bridge"
+  ],
+  "fusion": "concat_product",
+  "rounds": 100,
+  "local_epochs": 1,
+  "warmup_rounds": 5,
+  "lr_schedule": "cosine",
+  "hidden_dim": 128,
+  "adapter_dim": 32,
+  "patience": 10,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "batch_size": 64,
+  "grad_clip": 5.0,
+  "prox_mu": 0.01,
+  "priority_count": 2,
+  "priority_sites": [],
+  "noninferiority_margin": 0.01,
+  "bootstrap_samples": 200,
+  "test_bootstrap": 2000,
+  "seed": 2026
+}
